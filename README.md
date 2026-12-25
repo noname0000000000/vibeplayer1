@@ -21,7 +21,7 @@
 
 ## Сайт
 
-Открыть в браузере: https://noname0000000000.github.io/vibeplayer/
+Открыть в браузере: https://noname0000000000.github.io/vibeplayer1/
 
 ## Важно
 
