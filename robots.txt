@@ -1,1 +1,3 @@
-
+User-agent: *
+Allow: /
+Sitemap: https://noname0000000000.github.io/vibeplayer/sitemap.xml
